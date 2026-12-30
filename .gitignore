@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+backend/.venv/
+.venv/
+
+# Local runtime data & secrets
+backend/data/
+.env
+*.db
+*.db-shm
+*.db-wal
+backups/
+*.log
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+*.local
+
+# ESP32 local credentials
+iot/esp32_firmware/config.h
+iot/esp32_firmware/.pio/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
