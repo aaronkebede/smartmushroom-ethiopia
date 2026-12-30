@@ -196,9 +196,9 @@ export function DashboardPage({
               <div className="font-display font-bold text-lg tabular-nums">{fmtNum(production.average_yield_kg)} kg</div>
             </div>
           </div>
-          <div className="flex items-center justify-between text-xs text-[#5C6661] pt-1 border-t border-stone-border">
-            <span>Biological Efficiency (harvested batches): <strong className="text-forest-700">{fmtNum(production.biological_efficiency_pct)}%</strong></span>
-            <span>Losses: <strong>{fmtNum(production.total_production_losses_kg)} kg</strong></span>
+          <div className="flex items-center justify-between gap-2 text-xs text-[#5C6661] pt-1 border-t border-stone-border">
+            <span className="whitespace-nowrap">Harvested BE: <strong className="text-forest-700">{fmtNum(production.biological_efficiency_pct)}%</strong></span>
+            <span className="whitespace-nowrap">Losses: <strong>{fmtNum(production.total_production_losses_kg)} kg</strong></span>
           </div>
         </div>
 

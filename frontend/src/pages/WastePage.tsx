@@ -278,9 +278,9 @@ export function WastePage({
                 <p className="text-xs text-[#5C6661]">{f.description}</p>
                 <div className="space-y-1.5 border-t border-stone-border pt-2.5">
                   {(f.ingredients || []).map((ing: any, idx: number) => (
-                    <div key={idx} className="flex items-center justify-between text-xs">
-                      <span className="text-[#3C4742]">{ing.ingredient}</span>
-                      <span className="font-mono tabular-nums font-medium">{ing.qty_kg} kg ({ing.pct}%)</span>
+                    <div key={idx} className="flex items-start justify-between gap-3 text-xs">
+                      <span className="text-[#3C4742] leading-snug">{ing.ingredient}</span>
+                      <span className="font-mono tabular-nums font-medium shrink-0 whitespace-nowrap">{ing.qty_kg} kg ({ing.pct}%)</span>
                     </div>
                   ))}
                 </div>

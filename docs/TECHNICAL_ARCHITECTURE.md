@@ -22,7 +22,7 @@ flowchart LR
     HTTP["HTTP REST (X-Device-Key)"]
     MQTT["Optional Mosquitto + Bridge"]
     API["FastAPI Backend (RBAC + Validation)"]
-    DB[("PostgreSQL / SQLite\n21 Relational Tables")]
+    DB[("PostgreSQL / SQLite\n22 Relational Tables")]
     HTTP --> API
     MQTT --> HTTP
     API <--> DB
@@ -70,9 +70,9 @@ Environmental alert thresholds dynamically adapt to the active batch's **strain*
 
 ---
 
-## 3. Core Database Tables (21 Tables)
+## 3. Core Database Tables (22 Tables)
 
-All 16 specification tables plus 5 supporting normalization/governance tables are implemented in SQLAlchemy (`backend/app/models.py`) and mirrored in PostgreSQL DDL (`database/schema_postgres.sql`):
+All 16 specification tables plus 6 supporting normalization/governance tables are implemented in SQLAlchemy (`backend/app/models.py`) and mirrored in PostgreSQL DDL (`database/schema_postgres.sql`):
 
 | Table | Purpose |
 |---|---|
